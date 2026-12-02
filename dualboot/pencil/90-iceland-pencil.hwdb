@@ -1,0 +1,3 @@
+# Move Pencil 2's F21 away from XKB's touchpad toggle for the button bridge.
+evdev:input:b0005v00D2p0580e*
+ KEYBOARD_KEY_70070=f24

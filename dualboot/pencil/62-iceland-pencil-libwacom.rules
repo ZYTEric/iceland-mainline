@@ -1,0 +1,4 @@
+# libwacom 2.18 does not accept BUS_SPI when looking up an evdev path.
+# Use the integrated I2C lookup class for libwacom, scoped to this SPI digitizer.
+# The kernel's evdev bus and the pen's zero vendor/product IDs stay as reported.
+ACTION!="remove", SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="NVTCapacitivePen", ATTRS{id/bustype}=="001c", ATTRS{id/vendor}=="0000", ATTRS{id/product}=="0000", ENV{PRODUCT}="18/0/0/0"

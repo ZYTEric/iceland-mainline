@@ -1,0 +1,2 @@
+# The Bluetooth HID node carries the double-click gesture only.
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="OnePlus Pencil 2", ATTRS{modalias}=="input:b0005v00D2p0580e*", SYMLINK+="input/iceland_pencil_button", TAG+="systemd", ENV{SYSTEMD_WANTS}+="iceland-pencil-button.service"

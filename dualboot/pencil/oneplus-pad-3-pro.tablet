@@ -1,0 +1,9 @@
+[Device]
+Name=OnePlus Pad 3 Pro (Pencil 2)
+ModelName=OnePlus Pad 3 Pro
+DeviceMatch=i2c|0000|0000|NVTCapacitivePen;
+IntegratedIn=Display;System;
+
+[Features]
+Stylus=true
+Reversible=false
